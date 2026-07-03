@@ -1,0 +1,8 @@
+BLACKWOLF V3.5.4 — MOBILE APP UI + EXECUTIVE REPORT R4
+
+1. index.html remains byte-for-byte identical to the original website build.
+2. Installed PWA opens mobile-app.html only.
+3. Mobile UI remains the selected BLACKWOLF mobile design.
+4. Executive Report is restored as a visible bottom-navigation item and remains available in the hamburger menu.
+5. Dashboard, Results, Run History, Settings, PDF/PNG report export, Excel processing, and duplicate alienCode warning remain included.
+6. Service Worker cache key updated to R4 to prevent an older installed UI from being reused.

@@ -1,0 +1,37 @@
+{
+  "id": "./mobile-app.html",
+  "name": "BLACKWOLF V3.5.4 Mobile",
+  "short_name": "BLACKWOLF",
+  "description": "ระบบตรวจสอบกรมธรรม์ต่างด้าวและสร้างไฟล์รายงานภายใน Browser",
+  "lang": "th",
+  "start_url": "./mobile-app.html?source=installed-pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#07111f",
+  "theme_color": "#0b1020",
+  "categories": [
+    "business",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "assets/blackwolf-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/blackwolf-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
